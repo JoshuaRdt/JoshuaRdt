@@ -13,7 +13,6 @@
 </p>
 </div>
 
-##  ABOUT ME👋
 
 ```yaml
 name: Joshua Radit P.H
