@@ -12,6 +12,9 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Trying+something+new+%F0%9F%9A%80;Welcome+to+my+GitHub!;Code+%E2%80%A2+Learn+%E2%80%A2+Explore" alt="Typing SVG" />
 </p>
 </div>
+<h1 align="center">
+  Hi There, I'm Joshua Radit 👋
+</h1>
 
 ##
 ```yaml
