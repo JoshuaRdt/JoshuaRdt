@@ -1,41 +1,73 @@
-<!-- Simpan banner yang sudah dibuat ke repo kamu sebagai: assets/banner.png -->
+<!-- ==================== HEADER ==================== -->
+
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=120&section=header&flip=true"
-    width="100%"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=WELCOME%20TO%20MY%20GITHUB🔥&fontSize=30&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
 </p>
-<div align="center">
+
 
 <img src="https://i.pinimg.com/1200x/d7/a0/e0/d7a0e07686e15945172b31787f08ce77.jpg" width="900" alt="Banner" />
 
 <h1 align="center">
-  Hello World! I'm Joshua Radit 👋
-</h1>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Trying+something+new+%F0%9F%9A%80;Welcome+to+my+GitHub!;Code+%E2%80%A2+Learn+%E2%80%A2+Explore" alt="Typing SVG" />
-
+  
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Trying+something+new+%F0%9F%9A%80;Welcome+to+my+GitHub!;Code+%E2%80%A2+Learn+%E2%80%A2+Explore" alt="Typing SVG" />
+</p>
 </div>
 
-## 🧑‍💻 About Me
+##  ABOUT ME👋
 
-- 🔭 **Currently exploring:** New things in technology
-- 🌱 **Currently learning:** Web Development
-- 💻 **Interested in:** HTML, CSS, JavaScript, PHP & Laravel
-- 🛠️ **Building:** Projects to improve my coding skills
-- 🎯 **Goal:** Always learning and becoming a better developer
-  <br>
+```yaml
+name: Joshua Radit P.H
+role: Student & Aspiring Developer
+interests:
+  - Web Development
+  - Internet of Things (IoT)
+  - Programming
+  - Technology Exploration
 
-## <center> 💻Want to master :
+currently learning:
+  - HTML, CSS, JavaScript
+  - PHP & Laravel
+  - Database Management
+  - Python
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,python,react,git,github,kali&perline=6" />
+goals:
+  - Build Useful Projects
+  - Improve Programming Skills
+  - Become a Better Developer
+```
+
+
+---
+
+
+## 🛠️ TECH STACK & TOOLS
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,cpp,swift" />
 </p>
-<br>
+
+### ⚙️ Frameworks & Libraries
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,tailwind,react,vue,flutter,spring,nextjs" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,kali,debian" />
+</p>
+
+---
+
+
+
 <p align="center"> <a href="https://github.com/JoshuaRdt"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> </a> </p>
 <p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3docm1vaGUyZG14d3BtZmJhN2Q5ZTgzZ292OXRwZm9uNmJxaXVrZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vXyIMuWbGTMtO/giphy.gif" width="45%" alt="GIF kiri">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmtwbXZ4bXJicG1hb3F2aGx1bXQ1djRpMnJ2NTlreHN3N3A4eWQ4cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/J6JazAkCVLId91L4yM/giphy.gif" width="45%" alt="GIF kanan">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHdydGxqeTFqaTB6bWIyN3Y5cnY2YzZjZm1hbGw5NDU2bXB3emZ0MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2tB0DyqaFczf5n2CK7/giphy.gif" width="45%" alt="GIF kiri">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXRrYXV5OHphMGY1NmoweWEwbGQyNmR4MjNnemk1cGo4eTYxaHh6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XHM5qC18iKztUyioMD/giphy.gif" width="45%" alt="GIF kanan">
 </p>
 <p align="center">
   <img
@@ -47,8 +79,8 @@
 </div>
 
 <!-- ==================== ADDITIONAL SECTION ==================== -->
-
-## 🖥️ What I'm Currently Learning
+---
+## WHAT I'M CURRENTLY LEARNING❓
 
 ```text
 🌱 Learning Web Development
@@ -60,28 +92,22 @@
 
 ---
 
-## 💡 Developer Mindset
 
-> Start by thinking about the problem, not by jumping straight to the code.
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%8C%B1;Keep+Building+%F0%9F%9A%80;Keep+Improving+%F0%9F%92%BB;Never+Stop+Exploring+%F0%9F%94%A5" alt="Developer Typing" />
-</p>
+
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoshuaRdt&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Top Languages" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=JoshuaRdt&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+
+</div>
 
 ---
 
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=JoshuaRdt&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</p>
-<p align="center">
-<p align="center">
-
-
-
-</p> 
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
