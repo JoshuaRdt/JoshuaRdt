@@ -39,7 +39,7 @@
 </p>
 <p align="center">
   <img
-    src="./zoro.jpg"
+    src="./zoroo.png"
     width="750"
     height="350"
     alt="Banner"
